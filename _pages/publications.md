@@ -3,7 +3,16 @@ layout: single
 title: "Publications"
 permalink: /publications/
 ---
+## 2027
+* **RESTberus: Trace-Aware Benchmarking of Automated REST API Testing Tools Across Microservice Dependencies**  
+   John Toniutti, Massimiliano Baldo, Marino Miculan, Vincenzo Riccio  
+  *In Proceedings of the 20th IEEE International Conference on Software Testing, Verification and Validation (ICST 2027)*
+  
 ## 2026
+* **Security Assessment of Private Package Repositories: an Experience on Acc-Py at CERN**  
+   Michele Lizzit, Francesco Pinzauti, Marino Miculan, Vincenzo Riccio  
+  *Journal of Software: Evolution and Process (JSEP)*  
+  
 * **Security Assessment of Private Package Repositories: an Experience on Acc-Py at CERN**  
    Michele Lizzit, Francesco Pinzauti, Marino Miculan, Vincenzo Riccio  
   *Journal of Software: Evolution and Process (JSEP)*  
