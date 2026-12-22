@@ -8,10 +8,7 @@ permalink: /publications/
    John Toniutti, Massimiliano Baldo, Marino Miculan, Vincenzo Riccio  
   *In Proceedings of the 20th IEEE International Conference on Software Testing, Verification and Validation (ICST 2027)*
   
-## 2026
-* **Security Assessment of Private Package Repositories: an Experience on Acc-Py at CERN**  
-   Michele Lizzit, Francesco Pinzauti, Marino Miculan, Vincenzo Riccio  
-  *Journal of Software: Evolution and Process (JSEP)*  
+## 2026 
   
 * **Security Assessment of Private Package Repositories: an Experience on Acc-Py at CERN**  
    Michele Lizzit, Francesco Pinzauti, Marino Miculan, Vincenzo Riccio  
