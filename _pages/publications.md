@@ -173,12 +173,12 @@ permalink: /publications/
   *In Companion Proceedings for the ISSTA/ECOOP 2018 Workshops (INTUITESTBEDS@ISSTA/ECOOP 2018)*  
   [\[PDF\]](../assets/pdf/intuitestbeds2018.pdf) [\[slides\]](../assets/slides/intuitestbeds2018_slides.pdf)
 
+## 2017
 * **Why does the orientation change mess up my Android application? From GUI failures to code faults**  
   Domenico Amalfitano, Vincenzo Riccio, Ana CR Paiva, and Anna Rita Fasolino  
-  *Software Testing, Verification and Reliability (STVR 2018)*  
+  *Software Testing, Verification and Reliability (STVR)*  
   [\[PDF\]](../assets/pdf/stvr2018.pdf)
-
-## 2017
+  
 * **Towards a thing-in-the-loop approach for the verification and validation of IoT systems**  
   Domenico Amalfitano, Nicola Amatucci, Vincenzo De Simone, Vincenzo Riccio, and Anna Rita Fasolino  
   *In Proceedings of the 1st ACM Workshop on the Internet of Safe Things (SafeThings@SenSys 2017)*  
