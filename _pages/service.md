@@ -5,7 +5,8 @@ permalink: /service/
 ---
 
 ## 📚 Editorial Service
-- Editorial Board Member, [Empirical Software Engineering](https://www.springer.com/journal/10664)  
+- Editorial Board Member, [Empirical Software Engineering](https://www.springer.com/journal/10664)
+- Editorial Board Member, [Software: Testing, Verification and Reliability](https://onlinelibrary.wiley.com/journal/10991689)    
 - Editorial Board Member, [Software Engineering Nexus](https://www.sciencedirect.com/journal/software-engineering-nexus)  
 
 ## 🗓️ Conference Organization
