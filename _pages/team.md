@@ -82,29 +82,6 @@ at the University of Udine. MADS is led by Prof. [Marino Miculan](https://marino
 **Expected completion:** 2027  
 **Selected work:** Security Assessment of Private Package Repositories: An Experience on Acc-Py at CERN — [JSEP 2026](../assets/pdf/JSEP26.pdf)
 
-### Alessandro De Biasi — MSc Researcher
-
-<div class="row" style="text-align: center;">
-  <img
-    src="{{ site.baseurl }}/assets/images/adb.png"
-    alt="Alessandro De Biasi"
-    style="
-      width: 160px;
-      max-width: 65%;
-      height: auto;
-      background-color: white;
-      padding: 10px;
-      border-radius: 50%;
-      display: inline-block;
-      box-sizing: border-box;
-      margin-bottom: 16px;
-    "
-  >
-</div>
-
-**Project:** Black-Box REST API Testing  
-**Expected completion:** 2026. 
-
 ### John Toniutti — MSc Researcher
 
 <div class="row" style="text-align: center;">
@@ -128,32 +105,17 @@ at the University of Udine. MADS is led by Prof. [Marino Miculan](https://marino
 **Project:** Black-Box REST API Testing  
 **Expected completion:** 2027. 
 
-### Oliver Stevanovic — MSc Researcher
+### Marco Giunta — MSc Researcher
+**Project:** Agentic SE in Industry  
+**Expected completion:** 2027. 
 
-<div class="row" style="text-align: center;">
-  <img
-    src="{{ site.baseurl }}/assets/images/oliste.png"
-    alt="Oliver Stevanovic"
-    style="
-      width: 160px;
-      max-width: 65%;
-      height: auto;
-      background-color: white;
-      padding: 10px;
-      border-radius: 50%;
-      display: inline-block;
-      box-sizing: border-box;
-      margin-bottom: 16px;
-    "
-  >
-</div>
-
-**Project:** AI Agents and Secure Software Dependencies  
-**Expected completion:** 2026.
+### Gabriele Saba — MSc Researcher
+**Project:** Agentic SE for Security  
+**Expected completion:** 2027. 
 
 ## Current Students
 * INTERNET OF THINGS, BIG DATA, MACHINE LEARNING: Thomas Casasola, Filippo Marcolini
-* COMPUTER SCIENCE: Sofia Bledig, Alessandro Damiani, Alessandro Gaio, Veronica Negro, Fabio Pistrin, Michele Polo, Leonardo Sultato Tonon, Riccardo Tridente
+* COMPUTER SCIENCE: Sofia Bledig, Lorenzo Curtolo, Alessandro Damiani, Luka Ivicic, Veronica Negro, Ismael Scot, Leonardo Sultato Tonon
 
 ## Alumni
 
@@ -172,7 +134,9 @@ at the University of Udine. MADS is led by Prof. [Marino Miculan](https://marino
 - *DeepHyperion: Exploring the Feature Space of Deep Learning-Based Systems*, ISSTA 2021  
 - *DeepAtash: Focused Test Generation for Deep Learning Systems*, ISSTA 2023   
 
-### 6 M.Sc. Theses
+### 8 M.Sc. Theses
+* **Alessandro De Biasi**, Black-Box REST API Testing, 2026
+* **Oliver Stevanovic**, Secure Software Dependencies, 2026
 * **Matteo Pittis**, Agentic Software Development, 2026
 * **Riccardo Del Chin**, Empirical Assessment of RAG-based software, 2025
 * **Francesco Pinzauti**, thesis title: "An Empirical Assessment of Vulnerabilities of the CERN Internal Python ecosystem", co-advised with Marino Miculan, 2024
@@ -180,8 +144,8 @@ at the University of Udine. MADS is led by Prof. [Marino Miculan](https://marino
 * **Kiarash Jamshidi**, thesis title: "Exploiting Video Games to Test Autonomous Vehicles", co-advised with Paolo Tonella and Tahereh Zohdinasab, 2021
 * **Raffaele Sellitto**, thesis title: "Tools and Techniques for Memory Leak Detection in Android Mobile Applications", co-advised with Anna Rita Fasolino and Domenico Amalfitano, 2017
 
-### 41 B.Sc. Theses
+### 45 B.Sc. Theses
 * 2023: **Dario Simone**, **Stefano Monte**
 * 2024: **Lorenzo Biribin**, **Lorenzo Basoc**, **Oliver Stevanovic**, **Gabriele Saba**, **Gaia Simeoni**, **Giacomo Zampieri**, **Gianluca Fabris**, **Matteo Blonda**, **Iury Fior**, **Alessandro Gerotto**, **Alberto Movio**, **Nicolò Pettarin**, **Federica Zamparo**, **Nicola Revelant**
 * 2025: **Lorenzo Campo**, **Federico Del Bello**, **Federico Salvatore Delia**, **Federico Magnabosco**, **Thomas Omiciuolo**, **Filippo Salvatore Sturniolo**, **Jessica Tavano**
-* 2026: **Cristian Aquilino**, **Giulio Benes**, **Elvedin Dobrnjic**, **Alessandro Fabbri**, **Roland Gjopalaj**, **Filippo Mecozzi**, **Samuele Moro**, **Carlo Nordio**, **Gabriele Polizzotto**, **Cristian Radulescu**, **Moreno Scozzi**, **John Toniutti**, **Daniel Fragrante**, **Aleksandar Gajic**, **Davide Cossidente**, **Emanuele Driussi**, **Tommaso Trentin**, **Marco Ungaro**
+* 2026: **Cristian Aquilino**, **Giulio Benes**, **Davide Cossidente**, **Elvedin Dobrnjic**, **Emanuele Driussi**, **Alessandro Fabbri**, **Daniel Fragrante**, **Aleksandar Gajic**, **Alessandro Gaio**, **Roland Gjopalaj**, **Filippo Mecozzi**, **Samuele Moro**, **Carlo Nordio**, **Fabio Pistrin**, **Gabriele Polizzotto**, **Michele Polo**, **Cristian Radulescu**, **Moreno Scozzi**, **John Toniutti**, **Tommaso Trentin**, **Riccardo Tridente**, **Marco Ungaro**
